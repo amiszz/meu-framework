@@ -11,5 +11,7 @@
             "email": "alineishiwaki80@gmail.com"
         }
     ],
-    "require": {}
+    "require": {
+        "symfony/http-foundation": "^7.4"
+    }
 }
