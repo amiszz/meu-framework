@@ -1,0 +1,15 @@
+{
+    "name": "aline/meu-framework",
+    "autoload": {
+        "psr-4": {
+            "Aline\\MeuFramework\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "amisz",
+            "email": "alineishiwaki80@gmail.com"
+        }
+    ],
+    "require": {}
+}
